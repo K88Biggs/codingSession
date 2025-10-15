@@ -1,0 +1,1 @@
+SELECT t.id FROM transactions t LEFT JOIN receipts r ON r.tx_id=t.id WHERE t.status='SUCCESS' AND r.id IS NULL;

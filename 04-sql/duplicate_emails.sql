@@ -1,0 +1,1 @@
+SELECT email, COUNT(*) c FROM users GROUP BY email HAVING COUNT(*)>1;

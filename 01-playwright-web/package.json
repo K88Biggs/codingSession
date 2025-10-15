@@ -1,0 +1,14 @@
+{
+  "name": "wu-playwright-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "ajv": "^8.12.0"
+  }
+}
